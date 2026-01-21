@@ -6,15 +6,15 @@ function love.load()
     colorPallette = ColorPallette:new({
         {
             id = "ForestGreen",
-            color = Color.fromRGB(34, 139, 34),
+            color = Color.new("#228B22"),  -- hex string
         },
         {
             id = "DeepSkyBlue",
-            color = Color.fromRGB(0, 191, 255),
+            color = Color.new({0, 191, 255}),  -- RGB array
         },
         {
             id = "SaddleBrown",
-            color = Color.fromRGB(139, 69, 19),
+            color = Color.new({r=139, g=69, b=19}),  -- RGB table
         },
     })
 end
