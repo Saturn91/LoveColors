@@ -10,7 +10,7 @@ You can either load in the folder `src` directly into your love2d project or use
 
 ## use as a git submodule
 
-1. `git submodule add https://github.com/Saturn91/LoveColors.git libs`
+1. `git submodule add https://github.com/Saturn91/LoveColors.git libs/loveColors`
 2. in order to allow relative imports use this handy code:
 
 ```lua
