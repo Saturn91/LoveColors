@@ -1,7 +1,7 @@
 local ColorPallette = {}
 ColorPallette.__index = ColorPallette
 
-function ColorPallette:new(colors)
+function ColorPallette.new(colors)
     local colorTable = {}
 
     for _, color in ipairs(colors or {}) do
