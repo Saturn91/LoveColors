@@ -34,7 +34,7 @@ local ColorPallette = require("libs.loveColors.colorPallette")
 local colorPallette = nil
 
 function love.load()
-    colorPallette = ColorPallette:new({
+    colorPallette = ColorPallette.new({
         {
             id = "ForestGreen",
             color = Color.new("#228B22"),  -- hex string
